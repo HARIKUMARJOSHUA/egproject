@@ -1,0 +1,6 @@
+{
+  "name": "Optica Projection Lab",
+  "description": "Interactive 3D perspective projection apparatus with synchronized rigid-body rotation, live ray-plane intersections, and real-time mathematical verification.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
